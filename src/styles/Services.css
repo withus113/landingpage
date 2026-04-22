@@ -1,0 +1,37 @@
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  padding: 2.5rem;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--accent-primary);
+}
+
+.service-icon {
+  color: var(--accent-primary);
+  background: rgba(99, 102, 241, 0.1);
+  width: fit-content;
+  padding: 1rem;
+  border-radius: 12px;
+}
+
+.service-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.service-desc {
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
